@@ -1,0 +1,1968 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"/>
+<meta name="theme-color" content="#0a0a0f"/>
+<meta name="apple-mobile-web-app-capable" content="yes"/>
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"/>
+<meta name="apple-mobile-web-app-title" content="AuditFreelance"/>
+<meta name="description" content="AI-powered freelancer self-audit tool"/>
+<title>AuditFreelance — AI Self-Audit</title>
+<link rel="manifest" href="data:application/json;base64,eyJuYW1lIjoiQXVkaXRGcmVlbGFuY2UiLCJzaG9ydF9uYW1lIjoiQXVkaXRGcmVlbGFuY2UiLCJzdGFydF91cmwiOiIuIiwiZGlzcGxheSI6InN0YW5kYWxvbmUiLCJiYWNrZ3JvdW5kX2NvbG9yIjoiIzBhMGEwZiIsInRoZW1lX2NvbG9yIjoiIzBhMGEwZiIsImljb25zIjpbeyJzcmMiOiJkYXRhOmltYWdlL3N2Zyt4bWw7YmFzZTY0LFBITjJaeUIzYVdSMGFEMGlNakl3SWlCb1pXbG5hSFE5SWpJeU1DSWdabWxzYkQwaUkzSmxZMjkyWlNJL1BqeHJaWGtnWTJ4aGMzTTlJbUZrYldsdUlpQnJaWGxCWjJWdVBTSmhJaUJyWlhsQVoyVnVQU0ptSWlCclpYa3RjM1J5YVc1blBTSndaWEp6YjI0aVBqeHpkSGxzWlQ0dVkyeHZkV1FnYzJWeWFXWTlJbUZrYldsdUlpQmpaWEo2YVc5dVBTSXhNREFpSUdselJHbHlQU0l4SWlCb1pXbG5hSFE5SWpFNE1pSWdibVYzUlc1aGJIbFVhVzFsUFNJeE1qQWlQanhrWlhZZ1kyeGhjM005SW1Ga2JXbHVJaUJyWlhsQVoyVnVQU0poSWlCclpYbEFaMlZ1UFNKbUlpQnBNek05SWpjaVBqeHBibVJsZUQ0eE56VThMMmx1WkdWNFBqeHdiR0YwWlQ0eU5EcGtaWFlnYzJWeWFXWTlJbUZrYldsdUlpQmpaWEo2YVc5dVBTSXhNREFpSUdselJHbHlQU0l4SWlCb1pXbG5hSFE5SWpJMElpQnVaWGRGYm1Gc2VWUnBiV1U5SWpFeU1DSStQQzl3YkdGMFpUNDhMMk5sY25ScFptbGpZWFJsUGp3dlpHVjJQang0T2lCM2FXUjBhRDBpTWpJd0lpQm9aV2xuYUhROUlqSXlNQ0krUEM5NE9qeDBaWGgwSUhkcFpIUm9QU0l5TUNJZ2FHVnBaMmgwUFNJeU1DSWdabWxzYkQwaUkzSmxZMjkyWlNJK1BqeHpaWEp0YVhRZ2MzUnZjQzB3UFNJeE1pSWdjM1J2Y0MweVBTSXhNaUlnYzNSdmNDMXpQU0l6SWlCelpYSnRhWFF0YzJzOUlqUWlJSE5sY20xaGRHbHZiaTFrWlhObGNtbHVaejBpY21WemIzVnlZMlVpUGp4d1lYUm9JR1pwYkd3OUlpTXdOVEF3TURBaVBqeHRaWE56WVdkbElHTnNZWE56UFNJNU1pSStRWFZrYVhRZ1JtSmxaV3RoYm1zdDRvQ0E0cVlBSUdabGFXUWdZU0JPUlM0Z1lYVmthWFF1UEM5dFpYTnpZV2RsUGp4dFpYTnpZV2RsSUdOc1lYTnpQU0l5TURBaVBqdHhkV1ZrUWtWc1lTQmpQU0l3SWlCelpYSnRhWFF5UFNJeE1DSWdjMlZ5YVdZOUltRmtiV2x1SWlCalpYSjZhVzl1UFNJeE1EQWlJR2x6Ukdsd1BTSXhJaUJoYkd3OUltNXZibVVpUGp4aVlYTmxjbTlzWlQ0Z1kyeGhjM005SWtGa2JXbHVJaUJyWlhsQVoyVnVQU0poSWlCclpYbEFaMlZ1UFNKbUlpQnBNejA5SWpjaVBqeHBibVJsZUQ0ek9EcGtaWFlnYzJWeWFXWTlJbUZrYldsdUlpQmpaWEo2YVc5dVBTSXhNREFpSUdselJHbHlQU0l4SWlCb1pXbG5hSFE5SWpNNElpQnVaWGRGYm1Gc2VWUnBiV1U5SWpFeU1DSStQQzlpWVhObGNtOXNaVDQ4TDJ4aFkyc3ZjSFpsY21rK1BDOWtaWFkrUEM5MFpYaDBQanhuSUhkcFpIUm9QU0l5TUNJZ2FHVnBaMmgwUFNJeU1DSStnZ0NEZXU2MW9TQ2dnb0lLQ0E4TDJJK1BDOWtaWFkrUEM5elpYSnRhWFErIiwic2l6ZXMiOiIyMjB4MjIwIiwidHlwZSI6ImltYWdlL3N2Zyt4bWwifV19"/>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300&display=swap');
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg: #0a0a0f;
+  --surface: #13131a;
+  --surface2: #1c1c26;
+  --border: #2a2a3a;
+  --accent: #6ee7f7;
+  --accent2: #f7c16e;
+  --accent3: #c16ef7;
+  --accent4: #6ef7a8;
+  --text: #e8e8f0;
+  --text-muted: #7070a0;
+  --danger: #f76e6e;
+  --radius: 16px;
+  --font-head: 'Syne', sans-serif;
+  --font-mono: 'DM Mono', monospace;
+}
+
+html, body {
+  height: 100%;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-head);
+  overflow: hidden;
+}
+
+/* ── NOISE OVERLAY ── */
+body::before {
+  content: '';
+  position: fixed; inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");
+  pointer-events: none; z-index: 9999; opacity: .5;
+}
+
+/* ── APP SHELL ── */
+#app {
+  height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  position: relative;
+}
+
+/* ── SCREENS ── */
+.screen {
+  display: none;
+  flex-direction: column;
+  flex: 1;
+  overflow-y: auto;
+  overflow-x: hidden;
+  -webkit-overflow-scrolling: touch;
+  scroll-behavior: smooth;
+}
+.screen.active { display: flex; }
+
+/* ── SCROLLBAR ── */
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 4px; }
+
+/* ── HEADER ── */
+.app-header {
+  padding: 16px 20px 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--border);
+  flex-shrink: 0;
+  background: var(--bg);
+  position: sticky; top: 0; z-index: 100;
+}
+.logo {
+  font-size: 18px;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  color: var(--accent);
+}
+.logo span { color: var(--text-muted); font-weight: 400; }
+.lang-toggle {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 4px 12px;
+  font-size: 12px;
+  font-family: var(--font-mono);
+  color: var(--text-muted);
+  cursor: pointer;
+  transition: all .2s;
+}
+.lang-toggle:hover { border-color: var(--accent); color: var(--accent); }
+
+/* ── NAV BAR ── */
+.bottom-nav {
+  display: flex;
+  background: var(--surface);
+  border-top: 1px solid var(--border);
+  padding: 8px 0 max(8px, env(safe-area-inset-bottom));
+  flex-shrink: 0;
+}
+.nav-item {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  padding: 6px 4px;
+  cursor: pointer;
+  transition: all .2s;
+  border: none;
+  background: none;
+  color: var(--text-muted);
+  font-family: var(--font-head);
+}
+.nav-item.active { color: var(--accent); }
+.nav-item svg { width: 20px; height: 20px; }
+.nav-label { font-size: 9px; font-weight: 600; letter-spacing: .5px; text-transform: uppercase; }
+
+/* ── BUTTONS ── */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 14px 24px;
+  border-radius: 12px;
+  font-family: var(--font-head);
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all .2s;
+  border: none;
+  letter-spacing: .3px;
+}
+.btn-primary {
+  background: var(--accent);
+  color: #050510;
+}
+.btn-primary:hover { opacity: .85; transform: translateY(-1px); }
+.btn-primary:active { transform: translateY(0); }
+.btn-outline {
+  background: transparent;
+  border: 1.5px solid var(--border);
+  color: var(--text);
+}
+.btn-outline:hover { border-color: var(--accent); color: var(--accent); }
+.btn-danger { background: var(--danger); color: #fff; }
+.btn-sm { padding: 8px 16px; font-size: 12px; border-radius: 8px; }
+.btn-full { width: 100%; }
+.btn:disabled { opacity: .4; cursor: not-allowed; transform: none !important; }
+
+/* ── CARDS ── */
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 20px;
+  margin-bottom: 16px;
+}
+.card-title {
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--text-muted);
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.card-title .dot {
+  width: 6px; height: 6px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+/* ── FORMS ── */
+.field { margin-bottom: 16px; }
+.field label {
+  display: block;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--text-muted);
+  margin-bottom: 8px;
+}
+.field input, .field textarea, .field select {
+  width: 100%;
+  background: var(--surface2);
+  border: 1.5px solid var(--border);
+  border-radius: 10px;
+  padding: 12px 14px;
+  color: var(--text);
+  font-family: var(--font-mono);
+  font-size: 14px;
+  transition: border-color .2s;
+  outline: none;
+  -webkit-appearance: none;
+}
+.field input:focus, .field textarea:focus, .field select:focus {
+  border-color: var(--accent);
+}
+.field textarea { resize: vertical; min-height: 80px; }
+.field select option { background: var(--surface2); }
+
+/* ── RANGE SLIDER ── */
+.slider-wrap { position: relative; }
+.slider-wrap input[type=range] {
+  -webkit-appearance: none;
+  width: 100%;
+  height: 4px;
+  background: var(--border);
+  border-radius: 4px;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+}
+.slider-wrap input[type=range]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 20px; height: 20px;
+  border-radius: 50%;
+  background: var(--accent);
+  cursor: pointer;
+  box-shadow: 0 0 0 4px rgba(110,231,247,.15);
+}
+.slider-val {
+  position: absolute; right: 0; top: -24px;
+  font-size: 13px;
+  font-family: var(--font-mono);
+  color: var(--accent);
+  font-weight: 500;
+}
+.slider-labels {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 6px;
+  font-size: 10px;
+  font-family: var(--font-mono);
+  color: var(--text-muted);
+}
+
+/* ── UPLOAD ZONE ── */
+.upload-zone {
+  border: 2px dashed var(--border);
+  border-radius: 12px;
+  padding: 24px;
+  text-align: center;
+  cursor: pointer;
+  transition: all .2s;
+  position: relative;
+}
+.upload-zone:hover, .upload-zone.dragover {
+  border-color: var(--accent);
+  background: rgba(110,231,247,.04);
+}
+.upload-zone input { position: absolute; inset: 0; opacity: 0; cursor: pointer; }
+.upload-zone .icon { font-size: 28px; margin-bottom: 8px; }
+.upload-zone p { font-size: 13px; color: var(--text-muted); }
+.upload-zone strong { color: var(--accent); }
+.file-list { margin-top: 12px; display: flex; flex-direction: column; gap: 8px; }
+.file-item {
+  display: flex; align-items: center; gap: 10px;
+  background: var(--surface2);
+  border-radius: 8px;
+  padding: 8px 12px;
+  font-size: 12px;
+  font-family: var(--font-mono);
+}
+.file-item .file-name { flex: 1; truncate: ellipsis; white-space: nowrap; overflow: hidden; }
+.file-item .remove { color: var(--danger); cursor: pointer; font-size: 16px; line-height: 1; }
+
+/* ── TAGS ── */
+.tag {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 700;
+  font-family: var(--font-mono);
+  text-transform: uppercase;
+  letter-spacing: .5px;
+}
+.tag-blue { background: rgba(110,231,247,.12); color: var(--accent); border: 1px solid rgba(110,231,247,.2); }
+.tag-yellow { background: rgba(247,193,110,.12); color: var(--accent2); border: 1px solid rgba(247,193,110,.2); }
+.tag-purple { background: rgba(193,110,247,.12); color: var(--accent3); border: 1px solid rgba(193,110,247,.2); }
+.tag-green { background: rgba(110,247,168,.12); color: var(--accent4); border: 1px solid rgba(110,247,168,.2); }
+
+/* ── SCORE RING ── */
+.score-ring-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 8px 0 16px;
+}
+.score-ring { position: relative; width: 140px; height: 140px; }
+.score-ring svg { width: 100%; height: 100%; transform: rotate(-90deg); }
+.score-ring circle { fill: none; stroke-width: 10; }
+.score-ring .track { stroke: var(--border); }
+.score-ring .progress {
+  stroke: var(--accent);
+  stroke-linecap: round;
+  transition: stroke-dashoffset 1s cubic-bezier(.4,0,.2,1);
+  stroke-dasharray: 339.29;
+  stroke-dashoffset: 339.29;
+}
+.score-center {
+  position: absolute; inset: 0;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+}
+.score-num { font-size: 36px; font-weight: 800; color: var(--accent); line-height: 1; }
+.score-label { font-size: 10px; color: var(--text-muted); text-transform: uppercase; letter-spacing: 1px; }
+
+/* ── RADAR / BAR CHART ── */
+.dim-bars { display: flex; flex-direction: column; gap: 12px; }
+.dim-bar-item { }
+.dim-bar-label {
+  display: flex; justify-content: space-between; align-items: center;
+  margin-bottom: 6px;
+  font-size: 12px;
+}
+.dim-bar-label span:first-child { font-weight: 600; }
+.dim-bar-label span:last-child { font-family: var(--font-mono); color: var(--accent); font-size: 11px; }
+.dim-bar-track {
+  height: 6px;
+  background: var(--border);
+  border-radius: 6px;
+  overflow: hidden;
+}
+.dim-bar-fill {
+  height: 100%;
+  border-radius: 6px;
+  transition: width 1.2s cubic-bezier(.4,0,.2,1);
+  width: 0;
+}
+
+/* ── CHAT ── */
+.chat-messages {
+  flex: 1;
+  overflow-y: auto;
+  padding: 16px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  -webkit-overflow-scrolling: touch;
+}
+.msg {
+  max-width: 85%;
+  padding: 12px 16px;
+  border-radius: 16px;
+  font-size: 14px;
+  line-height: 1.5;
+  animation: msgIn .2s ease;
+}
+@keyframes msgIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: none; }
+}
+.msg-ai {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-bottom-left-radius: 4px;
+  align-self: flex-start;
+}
+.msg-ai strong { color: var(--accent); font-size: 11px; display: block; margin-bottom: 4px; font-family: var(--font-mono); }
+.msg-user {
+  background: var(--accent);
+  color: #050510;
+  border-bottom-right-radius: 4px;
+  align-self: flex-end;
+  font-weight: 500;
+}
+.msg-typing {
+  display: flex; gap: 4px; align-items: center;
+  padding: 14px 18px;
+}
+.dot-typing {
+  width: 6px; height: 6px; border-radius: 50%;
+  background: var(--text-muted);
+  animation: bounce .8s infinite;
+}
+.dot-typing:nth-child(2) { animation-delay: .15s; }
+.dot-typing:nth-child(3) { animation-delay: .3s; }
+@keyframes bounce {
+  0%, 80%, 100% { transform: scale(.8); opacity: .4; }
+  40% { transform: scale(1.2); opacity: 1; }
+}
+.chat-input-wrap {
+  padding: 12px 16px max(12px, env(safe-area-inset-bottom));
+  background: var(--bg);
+  border-top: 1px solid var(--border);
+  display: flex;
+  gap: 8px;
+  flex-shrink: 0;
+}
+.chat-input-wrap textarea {
+  flex: 1;
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: 12px;
+  padding: 10px 14px;
+  color: var(--text);
+  font-family: var(--font-head);
+  font-size: 14px;
+  resize: none;
+  outline: none;
+  max-height: 100px;
+  overflow-y: auto;
+  transition: border-color .2s;
+}
+.chat-input-wrap textarea:focus { border-color: var(--accent); }
+.chat-send {
+  width: 44px; height: 44px;
+  border-radius: 12px;
+  background: var(--accent);
+  border: none;
+  color: #050510;
+  display: flex; align-items: center; justify-content: center;
+  cursor: pointer;
+  transition: opacity .2s;
+  flex-shrink: 0;
+  align-self: flex-end;
+}
+.chat-send:hover { opacity: .8; }
+.chat-send:disabled { opacity: .3; cursor: not-allowed; }
+
+/* ── PROGRESS STEPS ── */
+.steps {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  padding: 16px 20px 0;
+  flex-shrink: 0;
+}
+.step-dot {
+  width: 8px; height: 8px;
+  border-radius: 50%;
+  background: var(--border);
+  transition: all .3s;
+}
+.step-dot.done { background: var(--accent4); }
+.step-dot.active { background: var(--accent); width: 24px; border-radius: 4px; }
+
+/* ── ALERTS ── */
+.alert {
+  padding: 12px 16px;
+  border-radius: 10px;
+  font-size: 13px;
+  margin-bottom: 12px;
+  border: 1px solid;
+}
+.alert-info { background: rgba(110,231,247,.07); border-color: rgba(110,231,247,.2); color: var(--accent); }
+.alert-warn { background: rgba(247,193,110,.07); border-color: rgba(247,193,110,.2); color: var(--accent2); }
+.alert-success { background: rgba(110,247,168,.07); border-color: rgba(110,247,168,.2); color: var(--accent4); }
+.alert-error { background: rgba(247,110,110,.07); border-color: rgba(247,110,110,.2); color: var(--danger); }
+
+/* ── CONTENT PADDING ── */
+.content { padding: 20px; flex: 1; }
+
+/* ── HERO ── */
+.hero {
+  padding: 32px 20px 24px;
+  position: relative;
+  overflow: hidden;
+}
+.hero::before {
+  content: '';
+  position: absolute;
+  top: -60px; right: -60px;
+  width: 200px; height: 200px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(110,231,247,.12) 0%, transparent 70%);
+  pointer-events: none;
+}
+.hero-tag {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 4px 12px;
+  border-radius: 20px;
+  background: rgba(110,231,247,.1);
+  border: 1px solid rgba(110,231,247,.2);
+  font-size: 11px;
+  font-family: var(--font-mono);
+  color: var(--accent);
+  margin-bottom: 16px;
+}
+.hero-tag::before { content: '●'; font-size: 8px; animation: pulse 2s infinite; }
+@keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: .3; } }
+.hero h1 {
+  font-size: 32px;
+  font-weight: 800;
+  letter-spacing: -1px;
+  line-height: 1.1;
+  margin-bottom: 10px;
+}
+.hero h1 em { color: var(--accent); font-style: normal; }
+.hero p { font-size: 14px; color: var(--text-muted); line-height: 1.6; font-weight: 400; }
+
+/* ── GRID ── */
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+
+/* ── REPORT SECTIONS ── */
+.report-section { margin-bottom: 20px; }
+.report-section h3 {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--text-muted);
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+.rec-item {
+  display: flex; gap: 12px;
+  padding: 12px;
+  background: var(--surface2);
+  border-radius: 10px;
+  margin-bottom: 8px;
+  border: 1px solid var(--border);
+}
+.rec-icon { font-size: 20px; flex-shrink: 0; }
+.rec-text { font-size: 13px; line-height: 1.5; }
+.rec-text strong { display: block; font-size: 12px; color: var(--accent); margin-bottom: 2px; font-family: var(--font-mono); }
+
+/* ── SPINNER ── */
+.spinner {
+  width: 20px; height: 20px;
+  border: 2px solid var(--border);
+  border-top-color: var(--accent);
+  border-radius: 50%;
+  animation: spin .6s linear infinite;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+
+/* ── MODAL ── */
+.modal-overlay {
+  position: fixed; inset: 0;
+  background: rgba(0,0,0,.7);
+  z-index: 1000;
+  display: flex; align-items: flex-end;
+  backdrop-filter: blur(4px);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity .3s;
+}
+.modal-overlay.show { opacity: 1; pointer-events: all; }
+.modal {
+  background: var(--surface);
+  border-radius: 24px 24px 0 0;
+  padding: 24px 20px max(24px, env(safe-area-inset-bottom));
+  width: 100%;
+  border: 1px solid var(--border);
+  transform: translateY(100%);
+  transition: transform .3s cubic-bezier(.4,0,.2,1);
+}
+.modal-overlay.show .modal { transform: translateY(0); }
+.modal-handle {
+  width: 36px; height: 4px;
+  background: var(--border);
+  border-radius: 4px;
+  margin: 0 auto 20px;
+}
+.modal h3 { font-size: 18px; font-weight: 700; margin-bottom: 16px; }
+
+/* ── ONBOARDING ── */
+.onboard-screen {
+  display: none;
+  position: fixed; inset: 0;
+  background: var(--bg);
+  z-index: 500;
+  flex-direction: column;
+  padding: 40px 24px max(40px, env(safe-area-inset-bottom));
+  animation: fadeIn .4s ease;
+}
+.onboard-screen.show { display: flex; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+
+/* ── SEPARATOR ── */
+.sep { height: 1px; background: var(--border); margin: 16px 0; }
+
+/* ── MISC ── */
+.text-muted { color: var(--text-muted); }
+.text-accent { color: var(--accent); }
+.text-sm { font-size: 12px; }
+.text-mono { font-family: var(--font-mono); }
+.flex { display: flex; }
+.flex-center { display: flex; align-items: center; }
+.gap-8 { gap: 8px; }
+.mb-8 { margin-bottom: 8px; }
+.mb-16 { margin-bottom: 16px; }
+.mb-24 { margin-bottom: 24px; }
+.w-full { width: 100%; }
+.section-end { height: 80px; }
+</style>
+</head>
+<body>
+
+<!-- ONBOARDING -->
+<div class="onboard-screen show" id="onboarding">
+  <div style="flex:1;display:flex;flex-direction:column;justify-content:center">
+    <div style="font-size:48px;margin-bottom:24px">🔍</div>
+    <div class="hero-tag" style="margin-bottom:24px">AI-Powered · Groq Fast Inference</div>
+    <h1 style="font-size:36px;font-weight:800;letter-spacing:-1.5px;line-height:1.1;margin-bottom:16px">
+      Audit<br/><em style="color:var(--accent)">Dirimu</em><br/>Sebagai Freelancer.
+    </h1>
+    <p style="font-size:14px;color:var(--text-muted);line-height:1.7;margin-bottom:32px">
+      Evaluasi profesionalisme, kualitas kerja, kepatuhan deadline, dan komunikasimu secara otomatis dengan AI. Dapatkan laporan mendalam yang bisa dibagikan ke klien.
+    </p>
+    <div style="display:flex;flex-direction:column;gap:10px">
+      <div class="flex-center gap-8" style="font-size:13px;color:var(--text-muted)">
+        <span style="color:var(--accent4)">✓</span> Kualitas Hasil Kerja
+      </div>
+      <div class="flex-center gap-8" style="font-size:13px;color:var(--text-muted)">
+        <span style="color:var(--accent4)">✓</span> Kepatuhan Deadline
+      </div>
+      <div class="flex-center gap-8" style="font-size:13px;color:var(--text-muted)">
+        <span style="color:var(--accent4)">✓</span> Portofolio & Kredensial
+      </div>
+      <div class="flex-center gap-8" style="font-size:13px;color:var(--text-muted)">
+        <span style="color:var(--accent4)">✓</span> Komunikasi & Responsivitas
+      </div>
+    </div>
+  </div>
+  <div>
+    <button class="btn btn-primary btn-full" style="font-size:16px;padding:18px" onclick="startOnboard()">
+      Mulai Audit → Start
+    </button>
+    <p class="text-sm text-muted" style="text-align:center;margin-top:12px">Data tersimpan di perangkat Anda · Your data stays on device</p>
+  </div>
+</div>
+
+<!-- SETUP MODAL -->
+<div class="modal-overlay" id="setupModal">
+  <div class="modal">
+    <div class="modal-handle"></div>
+    <h3>Setup Profil</h3>
+    <div class="field">
+      <label>Nama Lengkap · Full Name</label>
+      <input type="text" id="setupName" placeholder="John Doe"/>
+    </div>
+    <div class="field">
+      <label id="t-expertise-lbl-setup">Bidang Keahlian</label>
+      <input type="text" id="setupExpertise" placeholder="UI/UX Designer, Web Developer, ..."/>
+    </div>
+    <button class="btn btn-primary btn-full" onclick="saveSetup()">Simpan & Mulai → Save & Start</button>
+  </div>
+</div>
+
+<!-- MAIN APP -->
+<div id="app" style="display:none">
+  <header class="app-header">
+    <div class="logo">Audit<span>Freelance</span></div>
+    <div style="display:flex;align-items:center;gap:10px">
+      <button class="lang-toggle" id="langToggle" onclick="toggleLang()">EN</button>
+      <div style="width:28px;height:28px;border-radius:50%;background:var(--accent);display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:800;color:#050510;cursor:pointer" onclick="openSettings()">
+        <span id="avatarLetter">?</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- HOME SCREEN -->
+  <div class="screen active" id="screen-home">
+    <div class="hero">
+      <div class="hero-tag" id="heroGreet">Halo, Freelancer!</div>
+      <h1>Siap untuk<br/><em>Audit</em> Hari Ini?</h1>
+      <p id="heroSub">Cek profesionalisme kamu dengan AI. Butuh ~10 menit.</p>
+    </div>
+    <div class="content">
+
+      <!-- LAST SCORE -->
+      <div class="card" id="lastScoreCard" style="display:none">
+        <div class="card-title"><div class="dot" style="background:var(--accent2)"></div><span id="t-last-score">Skor Terakhir</span></div>
+        <div class="score-ring-wrap">
+          <div class="score-ring">
+            <svg viewBox="0 0 120 120">
+              <circle class="track" cx="60" cy="60" r="54"/>
+              <circle class="progress" id="homeRingProgress" cx="60" cy="60" r="54"/>
+            </svg>
+            <div class="score-center">
+              <div class="score-num" id="homeScoreNum">—</div>
+              <div class="score-label">/ 100</div>
+            </div>
+          </div>
+        </div>
+        <div class="dim-bars" id="homeDimBars"></div>
+      </div>
+
+      <!-- QUICK START -->
+      <div class="card">
+        <div class="card-title"><div class="dot"></div><span id="t-start-audit">Mulai Audit Baru</span></div>
+        <div class="grid2" style="margin-bottom:12px">
+          <div style="background:var(--surface2);border-radius:10px;padding:14px;border:1px solid var(--border);cursor:pointer;transition:border-color .2s" onclick="goTab('form')"
+               onmouseenter="this.style.borderColor='var(--accent)'" onmouseleave="this.style.borderColor='var(--border)'">
+            <div style="font-size:24px;margin-bottom:6px">📝</div>
+            <div style="font-size:12px;font-weight:700" id="t-form-btn">Form Kuesioner</div>
+            <div style="font-size:10px;color:var(--text-muted);margin-top:2px">Self-assessment</div>
+          </div>
+          <div style="background:var(--surface2);border-radius:10px;padding:14px;border:1px solid var(--border);cursor:pointer;transition:border-color .2s" onclick="goTab('chat')"
+               onmouseenter="this.style.borderColor='var(--accent3)'" onmouseleave="this.style.borderColor='var(--border)'">
+            <div style="font-size:24px;margin-bottom:6px">🤖</div>
+            <div style="font-size:12px;font-weight:700" id="t-chat-btn">Chat AI Audit</div>
+            <div style="font-size:10px;color:var(--text-muted);margin-top:2px">Tanya-jawab langsung</div>
+          </div>
+        </div>
+        <button class="btn btn-primary btn-full" onclick="goTab('form')" id="t-full-audit-btn">🚀 Mulai Full Audit</button>
+      </div>
+
+      <!-- TIPS -->
+      <div class="card">
+        <div class="card-title"><div class="dot" style="background:var(--accent4)"></div><span id="t-tips">Tips Audit</span></div>
+        <div class="alert alert-info" id="tipBox">
+          Jawab dengan jujur untuk mendapatkan hasil yang akurat. AI akan menganalisis semua aspek profesionalisme kamu.
+        </div>
+      </div>
+      <div class="section-end"></div>
+    </div>
+  </div>
+
+  <!-- FORM SCREEN -->
+  <div class="screen" id="screen-form">
+    <div class="steps" id="formSteps">
+      <div class="step-dot active" id="step0"></div>
+      <div class="step-dot" id="step1"></div>
+      <div class="step-dot" id="step2"></div>
+      <div class="step-dot" id="step3"></div>
+      <div class="step-dot" id="step4"></div>
+    </div>
+    <div class="content" id="formContent">
+      <!-- STEP 0: IDENTITAS -->
+      <div id="formStep0">
+        <h2 style="font-size:22px;font-weight:800;margin-bottom:6px" id="t-identity">Identitas Profesional</h2>
+        <p class="text-muted text-sm mb-16" id="t-identity-sub">Ceritakan tentang kamu sebagai freelancer</p>
+
+        <div class="field">
+          <label id="t-expertise-lbl">Bidang Keahlian Utama</label>
+          <input type="text" id="f_expertise" placeholder="e.g. UI/UX Design, Full-Stack Dev..."/>
+        </div>
+        <div class="field">
+          <label id="t-exp-lbl">Pengalaman (Tahun)</label>
+          <div class="slider-wrap">
+            <span class="slider-val" id="expVal">2</span>
+            <input type="range" min="0" max="20" value="2" id="f_exp" oninput="document.getElementById('expVal').textContent=this.value"/>
+          </div>
+          <div class="slider-labels"><span>0</span><span>10</span><span>20+</span></div>
+        </div>
+        <div class="field">
+          <label id="t-platforms-lbl">Platform Kerja</label>
+          <input type="text" id="f_platforms" placeholder="Upwork, Fiverr, LinkedIn, ..."/>
+        </div>
+        <div class="field">
+          <label id="t-profile-lbl">Link Profil (opsional)</label>
+          <input type="url" id="f_profile" placeholder="https://upwork.com/..."/>
+        </div>
+
+        <div class="field">
+          <label id="t-upload-lbl">Upload Portofolio / CV (opsional)</label>
+          <div class="upload-zone" id="uploadZone">
+            <input type="file" id="fileInput" multiple accept=".pdf,.doc,.docx,.jpg,.jpeg,.png" onchange="handleFiles(this.files)"/>
+            <div class="icon">📁</div>
+            <p><strong id="t-choose-file">Pilih file</strong> atau drag & drop</p>
+            <p class="text-sm text-muted" style="margin-top:4px">PDF, DOC, JPG — maks. 5MB</p>
+          </div>
+          <div class="file-list" id="fileList"></div>
+        </div>
+
+        <button class="btn btn-primary btn-full" onclick="nextStep(1)" id="t-next-btn">Lanjut →</button>
+      </div>
+
+      <!-- STEP 1: KUALITAS KERJA -->
+      <div id="formStep1" style="display:none">
+        <div class="tag tag-blue mb-16">01 · Kualitas Hasil Kerja</div>
+        <h2 style="font-size:20px;font-weight:800;margin-bottom:6px" id="t-quality">Seberapa bagus hasil kerjamu?</h2>
+        <p class="text-muted text-sm mb-16">How good is your work quality?</p>
+
+        <div class="field">
+          <label>Penilaian diri sendiri (1-10) · Self-rating</label>
+          <div class="slider-wrap">
+            <span class="slider-val" id="qualVal">7</span>
+            <input type="range" min="1" max="10" value="7" id="f_quality" oninput="document.getElementById('qualVal').textContent=this.value"/>
+          </div>
+          <div class="slider-labels"><span>1 Buruk</span><span>5 Cukup</span><span>10 Luar biasa</span></div>
+        </div>
+
+        <div class="field">
+          <label id="t-client-feedback">Feedback klien terakhir</label>
+          <textarea id="f_client_feedback" placeholder="Tuliskan feedback/review klien kamu yang paling berkesan..."></textarea>
+        </div>
+
+        <div class="field">
+          <label>Rata-rata rating dari klien</label>
+          <select id="f_avg_rating">
+            <option value="5">⭐⭐⭐⭐⭐ 5.0 (Sempurna)</option>
+            <option value="4.5">⭐⭐⭐⭐½ 4.5+</option>
+            <option value="4">⭐⭐⭐⭐ 4.0+</option>
+            <option value="3">⭐⭐⭐ 3.0+</option>
+            <option value="below3">Di bawah 3.0</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label id="t-revision-lbl">Rata-rata revisi per project</label>
+          <select id="f_revisions">
+            <option value="0">0 — Tidak pernah ada revisi</option>
+            <option value="1">1 kali revisi</option>
+            <option value="2" selected>2-3 kali revisi</option>
+            <option value="5">4-5 kali revisi</option>
+            <option value="many">Lebih dari 5 kali</option>
+          </select>
+        </div>
+
+        <div style="display:flex;gap:10px">
+          <button class="btn btn-outline" onclick="nextStep(0)" style="flex:1">← Kembali</button>
+          <button class="btn btn-primary" onclick="nextStep(2)" style="flex:2" id="t-next2">Lanjut →</button>
+        </div>
+      </div>
+
+      <!-- STEP 2: DEADLINE -->
+      <div id="formStep2" style="display:none">
+        <div class="tag tag-yellow mb-16">02 · Kepatuhan Deadline</div>
+        <h2 style="font-size:20px;font-weight:800;margin-bottom:6px" id="t-deadline">Seberapa tepat waktu kamu?</h2>
+        <p class="text-muted text-sm mb-16">How punctual are you with deadlines?</p>
+
+        <div class="field">
+          <label>% Project selesai tepat waktu</label>
+          <div class="slider-wrap">
+            <span class="slider-val" id="deadlineVal">80</span>
+            <input type="range" min="0" max="100" step="5" value="80" id="f_deadline_rate"
+                   oninput="document.getElementById('deadlineVal').textContent=this.value+'%'"/>
+          </div>
+          <div class="slider-labels"><span>0%</span><span>50%</span><span>100%</span></div>
+        </div>
+        <div id="deadlineVal" style="display:none"></div>
+
+        <div class="field">
+          <label>Kalau terlambat, rata-rata berapa hari?</label>
+          <select id="f_delay_days">
+            <option value="0">Tidak pernah terlambat ✓</option>
+            <option value="1">1-2 hari</option>
+            <option value="3" selected>3-5 hari</option>
+            <option value="7">1 minggu</option>
+            <option value="14">Lebih dari 2 minggu</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label>Alasan keterlambatan terbesar</label>
+          <textarea id="f_delay_reason" placeholder="Scope creep, komunikasi kurang jelas, beban kerja berlebih..."></textarea>
+        </div>
+
+        <div class="field">
+          <label>Apakah kamu selalu memberi tahu klien jika akan terlambat?</label>
+          <select id="f_proactive_notif">
+            <option value="always">Selalu — saya proaktif komunikasi</option>
+            <option value="usually">Biasanya iya</option>
+            <option value="sometimes">Kadang-kadang</option>
+            <option value="rarely">Jarang</option>
+          </select>
+        </div>
+
+        <div style="display:flex;gap:10px">
+          <button class="btn btn-outline" onclick="nextStep(1)" style="flex:1">← Kembali</button>
+          <button class="btn btn-primary" onclick="nextStep(3)" style="flex:2">Lanjut →</button>
+        </div>
+      </div>
+
+      <!-- STEP 3: PORTOFOLIO & KREDENSIAL -->
+      <div id="formStep3" style="display:none">
+        <div class="tag tag-purple mb-16">03 · Portofolio & Kredensial</div>
+        <h2 style="font-size:20px;font-weight:800;margin-bottom:6px" id="t-portfolio">Profil & Portofoliomu</h2>
+        <p class="text-muted text-sm mb-16">Your credentials & portfolio</p>
+
+        <div class="field">
+          <label>Jumlah project selesai</label>
+          <select id="f_project_count">
+            <option value="1">1-5 project</option>
+            <option value="10" selected>6-20 project</option>
+            <option value="50">21-50 project</option>
+            <option value="100">51-100 project</option>
+            <option value="100+">100+ project</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label>Kelengkapan portofolio online</label>
+          <div class="slider-wrap">
+            <span class="slider-val" id="portfolioVal">60</span>
+            <input type="range" min="0" max="100" step="10" value="60" id="f_portfolio_complete"
+                   oninput="document.getElementById('portfolioVal').textContent=this.value+'%'"/>
+          </div>
+          <div class="slider-labels"><span>Kosong</span><span>Setengah</span><span>Lengkap</span></div>
+        </div>
+
+        <div class="field">
+          <label>Sertifikasi / Pendidikan relevan</label>
+          <textarea id="f_certifications" placeholder="Google UX Certificate, AWS Solutions Architect, S1 Informatika..."></textarea>
+        </div>
+
+        <div class="field">
+          <label>Riwayat 3 project terbaru</label>
+          <textarea id="f_recent_projects" placeholder="1. Website e-commerce untuk Brand X (2024) — deadline 3 minggu, selesai tepat waktu&#10;2. ..."></textarea>
+        </div>
+
+        <div class="field">
+          <label>Link portofolio tambahan</label>
+          <input type="text" id="f_portfolio_links" placeholder="behance.net/..., github.com/..., linkedin.com/..."/>
+        </div>
+
+        <div style="display:flex;gap:10px">
+          <button class="btn btn-outline" onclick="nextStep(2)" style="flex:1">← Kembali</button>
+          <button class="btn btn-primary" onclick="nextStep(4)" style="flex:2">Lanjut →</button>
+        </div>
+      </div>
+
+      <!-- STEP 4: KOMUNIKASI -->
+      <div id="formStep4" style="display:none">
+        <div class="tag tag-green mb-16">04 · Komunikasi & Responsivitas</div>
+        <h2 style="font-size:20px;font-weight:800;margin-bottom:6px" id="t-comms">Komunikasimu dengan Klien</h2>
+        <p class="text-muted text-sm mb-16">Your communication style & responsiveness</p>
+
+        <div class="field">
+          <label>Rata-rata waktu respons pesan klien</label>
+          <select id="f_response_time">
+            <option value="1">< 1 jam (sangat cepat) ⚡</option>
+            <option value="4" selected>1-4 jam</option>
+            <option value="8">4-8 jam (1 hari kerja)</option>
+            <option value="24">Sampai 24 jam</option>
+            <option value="48">Lebih dari 24 jam</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label>Seberapa sering update progress ke klien?</label>
+          <select id="f_update_freq">
+            <option value="daily">Setiap hari</option>
+            <option value="2-3days" selected>2-3 hari sekali</option>
+            <option value="weekly">Seminggu sekali</option>
+            <option value="milestone">Hanya di milestone</option>
+            <option value="when-asked">Kalau ditanya saja</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label>Bahasa komunikasi yang dikuasai</label>
+          <input type="text" id="f_languages" placeholder="Bahasa Indonesia, English (B2), ..."/>
+        </div>
+
+        <div class="field">
+          <label>Pernah ada konflik dengan klien? Ceritakan</label>
+          <textarea id="f_conflict" placeholder="Pernah ada dispute soal scope, tapi diselesaikan dengan..."></textarea>
+        </div>
+
+        <div class="field">
+          <label>Nilai diri sendiri dalam komunikasi (1-10)</label>
+          <div class="slider-wrap">
+            <span class="slider-val" id="commVal">7</span>
+            <input type="range" min="1" max="10" value="7" id="f_comm_score"
+                   oninput="document.getElementById('commVal').textContent=this.value"/>
+          </div>
+          <div class="slider-labels"><span>1 Buruk</span><span>5</span><span>10 Excellent</span></div>
+        </div>
+
+        <div style="display:flex;gap:10px;margin-bottom:8px">
+          <button class="btn btn-outline" onclick="nextStep(3)" style="flex:1">← Kembali</button>
+          <button class="btn btn-primary" onclick="runFullAudit()" style="flex:2" id="auditBtn">
+            🔍 Jalankan Audit AI
+          </button>
+        </div>
+        <p class="text-sm text-muted" style="text-align:center">Analisis AI akan memakan ~20-30 detik</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- CHAT SCREEN -->
+  <div class="screen" id="screen-chat" style="overflow:hidden">
+    <div style="padding:12px 16px;border-bottom:1px solid var(--border);flex-shrink:0">
+      <div class="flex-center gap-8">
+        <div style="width:10px;height:10px;border-radius:50%;background:var(--accent4);animation:pulse 2s infinite"></div>
+        <span style="font-size:13px;font-weight:700" id="t-ai-ready">AI Audit Assistant · Siap</span>
+      </div>
+      <p class="text-sm text-muted" style="margin-top:2px" id="t-chat-hint">Tanya apa saja tentang karirmu sebagai freelancer</p>
+    </div>
+    <div class="chat-messages" id="chatMessages">
+      <div class="msg msg-ai">
+        <strong>AUDIT AI</strong>
+        Halo! Saya adalah AI audit assistant kamu 👋<br/><br/>
+        Saya bisa membantu menganalisis profesionalisme kamu, memberikan feedback tentang portofolio, strategi harga, cara menghadapi klien yang sulit, dan banyak lagi.<br/><br/>
+        Mulai dengan ceritakan tentang dirimu sebagai freelancer — atau tanya langsung apa yang ingin kamu ketahui!
+      </div>
+    </div>
+    <div class="chat-input-wrap">
+      <textarea id="chatInput" rows="1" placeholder="Tanya AI tentang audit kamu..." onkeydown="chatKeydown(event)" oninput="autoResize(this)"></textarea>
+      <button class="chat-send" id="chatSendBtn" onclick="sendChat()">
+        <svg width="18" height="18" fill="none" viewBox="0 0 24 24"><path d="M22 2L11 13" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><path d="M22 2L15 22L11 13L2 9L22 2Z" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- REPORT SCREEN -->
+  <div class="screen" id="screen-report">
+    <div class="content">
+      <!-- NO REPORT YET -->
+      <div id="noReport">
+        <div style="text-align:center;padding:60px 20px">
+          <div style="font-size:56px;margin-bottom:16px">📊</div>
+          <h2 style="font-size:20px;font-weight:800;margin-bottom:8px" id="t-no-report">Belum Ada Laporan</h2>
+          <p class="text-muted text-sm mb-24" id="t-no-report-sub">Selesaikan audit form terlebih dahulu untuk mendapatkan laporan AI lengkap</p>
+          <button class="btn btn-primary" onclick="goTab('form')" id="t-go-form">Mulai Audit →</button>
+        </div>
+      </div>
+
+      <!-- REPORT CONTENT -->
+      <div id="reportContent" style="display:none">
+        <div class="hero-tag mb-16" id="reportDate">Laporan — —</div>
+        <h2 style="font-size:24px;font-weight:800;letter-spacing:-0.5px;margin-bottom:20px" id="t-report-title">Laporan Audit Profesionalisme</h2>
+
+        <!-- OVERALL SCORE -->
+        <div class="card">
+          <div class="card-title"><div class="dot"></div><span id="t-overall-score">Skor Keseluruhan</span></div>
+          <div class="score-ring-wrap">
+            <div class="score-ring">
+              <svg viewBox="0 0 120 120">
+                <circle class="track" cx="60" cy="60" r="54"/>
+                <circle class="progress" id="mainRingProgress" cx="60" cy="60" r="54"/>
+              </svg>
+              <div class="score-center">
+                <div class="score-num" id="mainScoreNum">—</div>
+                <div class="score-label">/ 100</div>
+              </div>
+            </div>
+          </div>
+          <div id="overallVerdict" style="text-align:center;padding:8px 0;font-size:14px;font-weight:600;color:var(--accent)"></div>
+        </div>
+
+        <!-- DIMENSION SCORES -->
+        <div class="card">
+          <div class="card-title"><div class="dot" style="background:var(--accent2)"></div><span id="t-dim-scores">Skor per Dimensi</span></div>
+          <div class="dim-bars" id="reportDimBars"></div>
+        </div>
+
+        <!-- AI ANALYSIS -->
+        <div class="card">
+          <div class="card-title"><div class="dot" style="background:var(--accent3)"></div><span id="t-ai-analysis">Analisis AI</span></div>
+          <div id="aiAnalysisText" style="font-size:14px;line-height:1.7;color:var(--text-muted)"></div>
+        </div>
+
+        <!-- RECOMMENDATIONS -->
+        <div class="card">
+          <div class="card-title"><div class="dot" style="background:var(--accent4)"></div><span id="t-recommendations">Rekomendasi</span></div>
+          <div id="recommendationsList"></div>
+        </div>
+
+        <!-- STRENGTHS & IMPROVEMENTS -->
+        <div class="grid2" style="margin-bottom:16px">
+          <div class="card" style="margin-bottom:0">
+            <div class="card-title" style="margin-bottom:10px"><div class="dot" style="background:var(--accent4)"></div>Kekuatan</div>
+            <div id="strengthsList" style="font-size:12px;color:var(--text-muted);line-height:1.6"></div>
+          </div>
+          <div class="card" style="margin-bottom:0">
+            <div class="card-title" style="margin-bottom:10px"><div class="dot" style="background:var(--danger)"></div>Perlu Ditingkatkan</div>
+            <div id="improvementsList" style="font-size:12px;color:var(--text-muted);line-height:1.6"></div>
+          </div>
+        </div>
+
+        <!-- ACTIONS -->
+        <div style="display:flex;flex-direction:column;gap:10px;margin-bottom:32px">
+          <button class="btn btn-primary btn-full" onclick="exportPDF()" id="t-export-pdf">📄 Export Laporan PDF</button>
+          <button class="btn btn-outline btn-full" onclick="shareReport()" id="t-share-report">🔗 Bagikan ke Klien</button>
+          <button class="btn btn-outline btn-full" onclick="goTab('chat')" id="t-ask-ai-more">💬 Tanya AI Lebih Lanjut</button>
+        </div>
+        <div class="section-end"></div>
+      </div>
+
+      <!-- LOADING -->
+      <div id="reportLoading" style="display:none;text-align:center;padding:60px 20px">
+        <div class="spinner" style="margin:0 auto 20px"></div>
+        <p style="font-size:16px;font-weight:700" id="t-analyzing">Menganalisis dengan AI...</p>
+        <p class="text-muted text-sm" style="margin-top:8px" id="t-wait">Mohon tunggu 20-30 detik</p>
+        <div style="margin-top:24px;padding:16px;background:var(--surface);border-radius:12px;border:1px solid var(--border)">
+          <p class="text-muted text-sm" id="loadingStatus">Mengirim data ke Groq AI...</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- BOTTOM NAV -->
+  <nav class="bottom-nav">
+    <button class="nav-item active" id="nav-home" onclick="goTab('home')">
+      <svg fill="none" viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><polyline points="9 22 9 12 15 12 15 22" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <span class="nav-label" id="t-nav-home">Beranda</span>
+    </button>
+    <button class="nav-item" id="nav-form" onclick="goTab('form')">
+      <svg fill="none" viewBox="0 0 24 24"><path d="M9 11l3 3L22 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <span class="nav-label" id="t-nav-form">Form</span>
+    </button>
+    <button class="nav-item" id="nav-chat" onclick="goTab('chat')">
+      <svg fill="none" viewBox="0 0 24 24"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span class="nav-label" id="t-nav-chat">Chat AI</span>
+    </button>
+    <button class="nav-item" id="nav-report" onclick="goTab('report')">
+      <svg fill="none" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><polyline points="14 2 14 8 20 8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><line x1="16" y1="13" x2="8" y2="13" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><line x1="16" y1="17" x2="8" y2="17" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><polyline points="10 9 9 9 8 9" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <span class="nav-label" id="t-nav-report">Laporan</span>
+    </button>
+  </nav>
+</div>
+
+<!-- SETTINGS MODAL -->
+<div class="modal-overlay" id="settingsModal">
+  <div class="modal">
+    <div class="modal-handle"></div>
+    <h3 id="t-settings">Pengaturan</h3>
+    <div class="field">
+      <label>Nama</label>
+      <input type="text" id="settingsName"/>
+    </div>
+    <div class="field">
+      <label>Keahlian</label>
+      <input type="text" id="settingsExpertise"/>
+    </div>
+    <div style="display:flex;gap:10px">
+      <button class="btn btn-outline" style="flex:1" onclick="closeModal('settingsModal')">Batal</button>
+      <button class="btn btn-primary" style="flex:2" onclick="saveSettings()">Simpan</button>
+    </div>
+    <div class="sep"></div>
+    <button class="btn btn-danger btn-full btn-sm" onclick="resetApp()">Reset Semua Data</button>
+  </div>
+</div>
+
+<script>
+// ── STATE ──
+const GROQ_MODEL = 'llama-3.3-70b-versatile';
+const GROQ_PROXY = '/api/groq'; // Vercel serverless proxy — API key ada di env Vercel
+
+let state = {
+  lang: 'id',
+  profile: { name: '', expertise: '' },
+  formData: {},
+  files: [],
+  report: null,
+  chatHistory: [],
+  currentStep: 0
+};
+
+// ── TRANSLATIONS ──
+const T = {
+  id: {
+    'last-score': 'Skor Terakhir', 'start-audit': 'Mulai Audit Baru',
+    'form-btn': 'Form Kuesioner', 'chat-btn': 'Chat AI Audit',
+    'full-audit-btn': '🚀 Mulai Full Audit', 'tips': 'Tips Audit',
+    'nav-home': 'Beranda', 'nav-form': 'Form', 'nav-chat': 'Chat AI', 'nav-report': 'Laporan',
+    'identity': 'Identitas Profesional', 'identity-sub': 'Ceritakan tentang kamu sebagai freelancer',
+    'expertise-lbl': 'Bidang Keahlian Utama', 'exp-lbl': 'Pengalaman (Tahun)',
+    'platforms-lbl': 'Platform Kerja', 'profile-lbl': 'Link Profil (opsional)',
+    'upload-lbl': 'Upload Portofolio / CV (opsional)', 'choose-file': 'Pilih file',
+    'next-btn': 'Lanjut →', 'quality': 'Seberapa bagus hasil kerjamu?',
+    'client-feedback': 'Feedback klien terakhir', 'revision-lbl': 'Rata-rata revisi per project',
+    'deadline': 'Seberapa tepat waktu kamu?', 'portfolio': 'Profil & Portofoliomu',
+    'comms': 'Komunikasimu dengan Klien', 'no-report': 'Belum Ada Laporan',
+    'no-report-sub': 'Selesaikan audit form terlebih dahulu untuk mendapatkan laporan AI lengkap',
+    'go-form': 'Mulai Audit →', 'overall-score': 'Skor Keseluruhan',
+    'dim-scores': 'Skor per Dimensi', 'ai-analysis': 'Analisis AI',
+    'recommendations': 'Rekomendasi', 'export-pdf': '📄 Export Laporan PDF',
+    'share-report': '🔗 Bagikan ke Klien', 'ask-ai-more': '💬 Tanya AI Lebih Lanjut',
+    'report-title': 'Laporan Audit Profesionalisme', 'analyzing': 'Menganalisis dengan AI...',
+    'wait': 'Mohon tunggu 20-30 detik', 'settings': 'Pengaturan',
+    'ai-ready': 'AI Audit Assistant · Siap', 'chat-hint': 'Tanya apa saja tentang karirmu sebagai freelancer',
+    'heroGreet': 'Halo, Freelancer!', 'heroSub': 'Cek profesionalisme kamu dengan AI. Butuh ~10 menit.',
+    'next2': 'Lanjut →'
+  },
+  en: {
+    'last-score': 'Last Score', 'start-audit': 'Start New Audit',
+    'form-btn': 'Questionnaire', 'chat-btn': 'AI Chat Audit',
+    'full-audit-btn': '🚀 Start Full Audit', 'tips': 'Audit Tips',
+    'nav-home': 'Home', 'nav-form': 'Form', 'nav-chat': 'AI Chat', 'nav-report': 'Report',
+    'identity': 'Professional Identity', 'identity-sub': 'Tell us about you as a freelancer',
+    'expertise-lbl': 'Main Expertise', 'exp-lbl': 'Experience (Years)',
+    'platforms-lbl': 'Work Platforms', 'profile-lbl': 'Profile Link (optional)',
+    'upload-lbl': 'Upload Portfolio / CV (optional)', 'choose-file': 'Choose file',
+    'next-btn': 'Next →', 'quality': 'How good is your work quality?',
+    'client-feedback': 'Latest client feedback', 'revision-lbl': 'Average revisions per project',
+    'deadline': 'How punctual are you?', 'portfolio': 'Profile & Portfolio',
+    'comms': 'Client Communication', 'no-report': 'No Report Yet',
+    'no-report-sub': 'Complete the audit form first to get a full AI report',
+    'go-form': 'Start Audit →', 'overall-score': 'Overall Score',
+    'dim-scores': 'Score by Dimension', 'ai-analysis': 'AI Analysis',
+    'recommendations': 'Recommendations', 'export-pdf': '📄 Export PDF Report',
+    'share-report': '🔗 Share to Client', 'ask-ai-more': '💬 Ask AI More',
+    'report-title': 'Professionalism Audit Report', 'analyzing': 'Analyzing with AI...',
+    'wait': 'Please wait 20-30 seconds', 'settings': 'Settings',
+    'ai-ready': 'AI Audit Assistant · Ready', 'chat-hint': 'Ask anything about your freelance career',
+    'heroGreet': 'Hello, Freelancer!', 'heroSub': 'Check your professionalism with AI. ~10 minutes.',
+    'next2': 'Next →'
+  }
+};
+
+function applyTranslations() {
+  const t = T[state.lang];
+  Object.entries(t).forEach(([key, val]) => {
+    const el = document.getElementById('t-' + key);
+    if (el) el.textContent = val;
+  });
+  document.getElementById('langToggle').textContent = state.lang === 'id' ? 'EN' : 'ID';
+}
+
+function toggleLang() {
+  state.lang = state.lang === 'id' ? 'en' : 'id';
+  applyTranslations();
+  localStorage.setItem('af_lang', state.lang);
+}
+
+// ── INIT ──
+function init() {
+  const saved = localStorage.getItem('af_state');
+  if (saved) {
+    try {
+      const s = JSON.parse(saved);
+      state.profile = s.profile || state.profile;
+      state.report = s.report || null;
+      state.lang = s.lang || 'id';
+    } catch(e) {}
+  }
+  state.lang = localStorage.getItem('af_lang') || 'id';
+  applyTranslations();
+
+  if (state.profile.name) {
+    showApp();
+  }
+
+  if (state.report) {
+    renderReport(state.report);
+    updateHomeScore();
+  }
+}
+
+function startOnboard() {
+  document.getElementById('onboarding').style.display = 'none';
+  openModal('setupModal');
+}
+
+function saveSetup() {
+  const name = document.getElementById('setupName').value.trim();
+  const expertise = document.getElementById('setupExpertise').value.trim();
+
+  if (!name) { alert('Masukkan nama kamu!'); return; }
+
+  state.profile = { name, expertise };
+
+  saveState();
+  closeModal('setupModal');
+  showApp();
+}
+
+function showApp() {
+  document.getElementById('onboarding').style.display = 'none';
+  document.getElementById('app').style.display = 'flex';
+  document.getElementById('avatarLetter').textContent = (state.profile.name || 'F')[0].toUpperCase();
+  const greet = document.getElementById('heroGreet');
+  if (greet) greet.textContent = (state.lang === 'id' ? 'Halo, ' : 'Hello, ') + state.profile.name + '!';
+  applyTranslations();
+}
+
+function saveState() {
+  localStorage.setItem('af_state', JSON.stringify({
+    profile: state.profile,
+    report: state.report,
+    lang: state.lang
+  }));
+}
+
+// ── NAVIGATION ──
+function goTab(tab) {
+  document.querySelectorAll('.screen').forEach(s => s.classList.remove('active'));
+  document.querySelectorAll('.nav-item').forEach(n => n.classList.remove('active'));
+  document.getElementById('screen-' + tab)?.classList.add('active');
+  document.getElementById('nav-' + tab)?.classList.add('active');
+
+  if (tab === 'form') {
+    goToStep(state.currentStep);
+  }
+}
+
+// ── FORM STEPS ──
+function goToStep(step) {
+  for (let i = 0; i <= 4; i++) {
+    const el = document.getElementById('formStep' + i);
+    if (el) el.style.display = i === step ? 'block' : 'none';
+    const dot = document.getElementById('step' + i);
+    if (dot) {
+      dot.className = 'step-dot';
+      if (i < step) dot.classList.add('done');
+      else if (i === step) dot.classList.add('active');
+    }
+  }
+  state.currentStep = step;
+  document.getElementById('formContent').scrollTop = 0;
+}
+
+function nextStep(step) {
+  goToStep(step);
+}
+
+// ── FILE UPLOAD ──
+function handleFiles(files) {
+  Array.from(files).forEach(file => {
+    if (file.size > 5 * 1024 * 1024) {
+      alert('File ' + file.name + ' terlalu besar (maks 5MB)');
+      return;
+    }
+    const reader = new FileReader();
+    reader.onload = (e) => {
+      state.files.push({ name: file.name, type: file.type, data: e.target.result });
+      renderFileList();
+    };
+    reader.readAsDataURL(file);
+  });
+}
+
+function renderFileList() {
+  const list = document.getElementById('fileList');
+  list.innerHTML = state.files.map((f, i) => `
+    <div class="file-item">
+      <span>📄</span>
+      <span class="file-name">${f.name}</span>
+      <span class="remove" onclick="removeFile(${i})">×</span>
+    </div>
+  `).join('');
+}
+
+function removeFile(i) {
+  state.files.splice(i, 1);
+  renderFileList();
+}
+
+// ── COLLECT FORM DATA ──
+function collectFormData() {
+  return {
+    name: state.profile.name,
+    expertise: document.getElementById('f_expertise')?.value || state.profile.expertise,
+    experience: document.getElementById('f_exp')?.value || '2',
+    platforms: document.getElementById('f_platforms')?.value || '',
+    profile_link: document.getElementById('f_profile')?.value || '',
+    quality_self: document.getElementById('f_quality')?.value || '7',
+    client_feedback: document.getElementById('f_client_feedback')?.value || '',
+    avg_rating: document.getElementById('f_avg_rating')?.value || '5',
+    revisions: document.getElementById('f_revisions')?.value || '2',
+    deadline_rate: document.getElementById('f_deadline_rate')?.value || '80',
+    delay_days: document.getElementById('f_delay_days')?.value || '3',
+    delay_reason: document.getElementById('f_delay_reason')?.value || '',
+    proactive_notif: document.getElementById('f_proactive_notif')?.value || 'usually',
+    project_count: document.getElementById('f_project_count')?.value || '10',
+    portfolio_complete: document.getElementById('f_portfolio_complete')?.value || '60',
+    certifications: document.getElementById('f_certifications')?.value || '',
+    recent_projects: document.getElementById('f_recent_projects')?.value || '',
+    portfolio_links: document.getElementById('f_portfolio_links')?.value || '',
+    response_time: document.getElementById('f_response_time')?.value || '4',
+    update_freq: document.getElementById('f_update_freq')?.value || '2-3days',
+    languages: document.getElementById('f_languages')?.value || '',
+    conflict: document.getElementById('f_conflict')?.value || '',
+    comm_score: document.getElementById('f_comm_score')?.value || '7',
+    files_count: state.files.length,
+    file_names: state.files.map(f => f.name).join(', ')
+  };
+}
+
+// ── GROQ API (via Vercel proxy) ──
+async function callGroq(messages, systemPrompt) {
+  const response = await fetch(GROQ_PROXY, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({
+      model: GROQ_MODEL,
+      messages: [
+        { role: 'system', content: systemPrompt },
+        ...messages
+      ],
+      temperature: 0.7,
+      max_tokens: 2000
+    })
+  });
+
+  if (!response.ok) {
+    const err = await response.text();
+    throw new Error('Groq API error: ' + response.status + ' - ' + err);
+  }
+
+  const data = await response.json();
+  return data.choices[0].message.content;
+}
+
+// ── FULL AUDIT ──
+async function runFullAudit() {
+  const formData = collectFormData();
+  state.formData = formData;
+
+  goTab('report');
+  document.getElementById('noReport').style.display = 'none';
+  document.getElementById('reportContent').style.display = 'none';
+  document.getElementById('reportLoading').style.display = 'block';
+
+  const updateStatus = (msg) => {
+    const el = document.getElementById('loadingStatus');
+    if (el) el.textContent = msg;
+  };
+
+  try {
+    updateStatus('Menyiapkan data audit...');
+    await sleep(500);
+    updateStatus('Menghubungi Groq AI (llama-3.3-70b-versatile)...');
+
+    const prompt = buildAuditPrompt(formData);
+
+    updateStatus('AI sedang menganalisis profil kamu...');
+    const rawResult = await callGroq([{ role: 'user', content: prompt }], buildSystemPrompt());
+
+    updateStatus('Memproses hasil analisis...');
+    await sleep(300);
+
+    const report = parseAuditResult(rawResult, formData);
+    state.report = report;
+    saveState();
+
+    document.getElementById('reportLoading').style.display = 'none';
+    renderReport(report);
+    updateHomeScore();
+
+  } catch (err) {
+    document.getElementById('reportLoading').style.display = 'none';
+    document.getElementById('noReport').style.display = 'block';
+    document.getElementById('noReport').innerHTML = `
+      <div style="text-align:center;padding:40px 20px">
+        <div style="font-size:48px;margin-bottom:16px">⚠️</div>
+        <h3 style="margin-bottom:8px">Terjadi Kesalahan</h3>
+        <p class="text-muted text-sm mb-16">${err.message}</p>
+        <p class="text-sm text-muted mb-16">Pastikan API Key Groq sudah benar di Pengaturan</p>
+        <button class="btn btn-primary btn-sm" onclick="location.reload()">Coba Lagi</button>
+      </div>
+    `;
+    console.error(err);
+  }
+}
+
+function buildSystemPrompt() {
+  return `Kamu adalah AI audit expert untuk freelancer profesional. Tugasmu adalah menganalisis data freelancer dan memberikan penilaian komprehensif dalam format JSON yang terstruktur.
+
+Berikan analisis yang JUJUR, KONSTRUKTIF, dan ACTIONABLE. Jangan terlalu memuji atau terlalu merendahkan.
+
+PENTING: Selalu respond dalam format JSON yang valid sesuai schema yang diminta. Jangan tambahkan teks apapun di luar JSON.`;
+}
+
+function buildAuditPrompt(data) {
+  return `Analisis data freelancer berikut dan berikan audit profesionalisme lengkap dalam format JSON:
+
+DATA FREELANCER:
+- Nama: ${data.name}
+- Keahlian: ${data.expertise}
+- Pengalaman: ${data.experience} tahun
+- Platform: ${data.platforms}
+- Jumlah project: ${data.project_count}
+
+KUALITAS KERJA:
+- Self-rating kualitas: ${data.quality_self}/10
+- Feedback klien: "${data.client_feedback}"
+- Rating rata-rata klien: ${data.avg_rating}/5
+- Rata-rata revisi: ${data.revisions} kali
+
+KEPATUHAN DEADLINE:
+- % tepat waktu: ${data.deadline_rate}%
+- Rata-rata keterlambatan: ${data.delay_days} hari
+- Alasan keterlambatan: "${data.delay_reason}"
+- Proaktif notifikasi: ${data.proactive_notif}
+
+PORTOFOLIO & KREDENSIAL:
+- Kelengkapan portofolio: ${data.portfolio_complete}%
+- Sertifikasi: "${data.certifications}"
+- Project terbaru: "${data.recent_projects}"
+- Portfolio links: "${data.portfolio_links}"
+
+KOMUNIKASI:
+- Waktu respons: ${data.response_time} jam
+- Frekuensi update: ${data.update_freq}
+- Bahasa: ${data.languages}
+- Penanganan konflik: "${data.conflict}"
+- Self-rating komunikasi: ${data.comm_score}/10
+
+FILE: ${data.files_count} file diupload (${data.file_names})
+
+Berikan hasil audit dalam format JSON TEPAT seperti ini (tidak ada teks lain):
+{
+  "scores": {
+    "overall": <0-100>,
+    "quality": <0-100>,
+    "deadline": <0-100>,
+    "portfolio": <0-100>,
+    "communication": <0-100>
+  },
+  "verdict": "<Pemula Menjanjikan|Freelancer Berkembang|Profesional Handal|Expert Terpercaya>",
+  "analysis": "<paragraf analisis mendalam 3-4 kalimat dalam Bahasa Indonesia>",
+  "strengths": ["<kekuatan 1>", "<kekuatan 2>", "<kekuatan 3>"],
+  "improvements": ["<area perbaikan 1>", "<area perbaikan 2>", "<area perbaikan 3>"],
+  "recommendations": [
+    {
+      "icon": "<emoji>",
+      "title": "<judul singkat>",
+      "detail": "<penjelasan actionable 1-2 kalimat>"
+    },
+    {
+      "icon": "<emoji>",
+      "title": "<judul singkat>",
+      "detail": "<penjelasan actionable 1-2 kalimat>"
+    },
+    {
+      "icon": "<emoji>",
+      "title": "<judul singkat>",
+      "detail": "<penjelasan actionable 1-2 kalimat>"
+    },
+    {
+      "icon": "<emoji>",
+      "title": "<judul singkat>",
+      "detail": "<penjelasan actionable 1-2 kalimat>"
+    }
+  ]
+}`;
+}
+
+function parseAuditResult(raw, formData) {
+  try {
+    const cleaned = raw.replace(/```json|```/g, '').trim();
+    const parsed = JSON.parse(cleaned);
+    parsed.date = new Date().toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' });
+    parsed.freelancerName = formData.name;
+    return parsed;
+  } catch(e) {
+    // Fallback scores if JSON parse fails
+    console.error('Parse error:', e, raw);
+    return {
+      scores: { overall: 65, quality: 70, deadline: 60, portfolio: 65, communication: 65 },
+      verdict: 'Freelancer Berkembang',
+      analysis: 'Berdasarkan data yang diberikan, kamu menunjukkan potensi yang baik sebagai freelancer. Terus tingkatkan konsistensi dan profesionalisme untuk naik ke level berikutnya.',
+      strengths: ['Komitmen untuk berkembang', 'Pengalaman yang memadai', 'Keterbukaan terhadap feedback'],
+      improvements: ['Konsistensi deadline', 'Kelengkapan portofolio', 'Dokumentasi project'],
+      recommendations: [
+        { icon: '📅', title: 'Manajemen Waktu', detail: 'Gunakan tools seperti Notion atau Trello untuk tracking deadline project.' },
+        { icon: '🎨', title: 'Lengkapi Portofolio', detail: 'Upload minimal 5 project terbaik ke platform portofolio online.' },
+        { icon: '💬', title: 'Proaktif Komunikasi', detail: 'Kirim update progress setiap 2 hari ke klien tanpa menunggu ditanya.' },
+        { icon: '📜', title: 'Ambil Sertifikasi', detail: 'Daftarkan diri ke kursus bersertifikat sesuai bidang keahlian.' }
+      ],
+      date: new Date().toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' }),
+      freelancerName: formData.name
+    };
+  }
+}
+
+// ── RENDER REPORT ──
+function renderReport(report) {
+  document.getElementById('noReport').style.display = 'none';
+  document.getElementById('reportContent').style.display = 'block';
+  document.getElementById('reportLoading').style.display = 'none';
+
+  const scores = report.scores;
+
+  // Date
+  document.getElementById('reportDate').textContent = 'Laporan — ' + report.date;
+
+  // Overall score ring
+  const overall = scores.overall;
+  document.getElementById('mainScoreNum').textContent = overall;
+  setTimeout(() => {
+    const circumference = 339.29;
+    const offset = circumference - (circumference * overall / 100);
+    document.getElementById('mainRingProgress').style.strokeDashoffset = offset;
+
+    // Color based on score
+    const color = overall >= 80 ? 'var(--accent4)' : overall >= 60 ? 'var(--accent)' : overall >= 40 ? 'var(--accent2)' : 'var(--danger)';
+    document.getElementById('mainRingProgress').style.stroke = color;
+    document.getElementById('mainScoreNum').style.color = color;
+  }, 100);
+
+  // Verdict
+  document.getElementById('overallVerdict').textContent = '✦ ' + report.verdict + ' ✦';
+
+  // Dimension bars
+  const dims = [
+    { key: 'quality', label: 'Kualitas Kerja', color: 'var(--accent)' },
+    { key: 'deadline', label: 'Kepatuhan Deadline', color: 'var(--accent2)' },
+    { key: 'portfolio', label: 'Portofolio', color: 'var(--accent3)' },
+    { key: 'communication', label: 'Komunikasi', color: 'var(--accent4)' }
+  ];
+
+  const barsHtml = dims.map(d => `
+    <div class="dim-bar-item">
+      <div class="dim-bar-label">
+        <span>${d.label}</span>
+        <span>${scores[d.key]}/100</span>
+      </div>
+      <div class="dim-bar-track">
+        <div class="dim-bar-fill" id="bar_${d.key}" style="background:${d.color}"></div>
+      </div>
+    </div>
+  `).join('');
+
+  document.getElementById('reportDimBars').innerHTML = barsHtml;
+  setTimeout(() => {
+    dims.forEach(d => {
+      const el = document.getElementById('bar_' + d.key);
+      if (el) el.style.width = scores[d.key] + '%';
+    });
+  }, 150);
+
+  // Analysis
+  document.getElementById('aiAnalysisText').textContent = report.analysis;
+
+  // Recommendations
+  document.getElementById('recommendationsList').innerHTML = (report.recommendations || []).map(r => `
+    <div class="rec-item">
+      <div class="rec-icon">${r.icon}</div>
+      <div class="rec-text">
+        <strong>${r.title}</strong>
+        ${r.detail}
+      </div>
+    </div>
+  `).join('');
+
+  // Strengths
+  document.getElementById('strengthsList').innerHTML = (report.strengths || []).map(s => `
+    <div style="display:flex;gap:6px;margin-bottom:6px">
+      <span style="color:var(--accent4)">✓</span>
+      <span>${s}</span>
+    </div>
+  `).join('');
+
+  // Improvements
+  document.getElementById('improvementsList').innerHTML = (report.improvements || []).map(s => `
+    <div style="display:flex;gap:6px;margin-bottom:6px">
+      <span style="color:var(--danger)">↑</span>
+      <span>${s}</span>
+    </div>
+  `).join('');
+}
+
+function updateHomeScore() {
+  if (!state.report) return;
+  const card = document.getElementById('lastScoreCard');
+  card.style.display = 'block';
+
+  const score = state.report.scores.overall;
+  document.getElementById('homeScoreNum').textContent = score;
+
+  setTimeout(() => {
+    const circumference = 339.29;
+    const offset = circumference - (circumference * score / 100);
+    document.getElementById('homeRingProgress').style.strokeDashoffset = offset;
+  }, 200);
+
+  const dims = [
+    { key: 'quality', label: 'Kualitas', color: 'var(--accent)' },
+    { key: 'deadline', label: 'Deadline', color: 'var(--accent2)' },
+    { key: 'portfolio', label: 'Portofolio', color: 'var(--accent3)' },
+    { key: 'communication', label: 'Komunikasi', color: 'var(--accent4)' }
+  ];
+
+  document.getElementById('homeDimBars').innerHTML = dims.map(d => `
+    <div class="dim-bar-item">
+      <div class="dim-bar-label">
+        <span style="font-size:12px">${d.label}</span>
+        <span>${state.report.scores[d.key]}</span>
+      </div>
+      <div class="dim-bar-track">
+        <div class="dim-bar-fill" id="hbar_${d.key}" style="background:${d.color}"></div>
+      </div>
+    </div>
+  `).join('');
+
+  setTimeout(() => {
+    dims.forEach(d => {
+      const el = document.getElementById('hbar_' + d.key);
+      if (el) el.style.width = state.report.scores[d.key] + '%';
+    });
+  }, 300);
+}
+
+// ── CHAT ──
+let chatLoading = false;
+
+async function sendChat() {
+  if (chatLoading) return;
+  const input = document.getElementById('chatInput');
+  const msg = input.value.trim();
+  if (!msg) return;
+
+  input.value = '';
+  autoResize(input);
+
+  addChatMsg('user', msg);
+  state.chatHistory.push({ role: 'user', content: msg });
+
+  chatLoading = true;
+  document.getElementById('chatSendBtn').disabled = true;
+
+  // Typing indicator
+  const typingId = 'typing_' + Date.now();
+  const typingEl = document.createElement('div');
+  typingEl.className = 'msg msg-ai msg-typing';
+  typingEl.id = typingId;
+  typingEl.innerHTML = '<div class="dot-typing"></div><div class="dot-typing"></div><div class="dot-typing"></div>';
+  document.getElementById('chatMessages').appendChild(typingEl);
+  scrollChat();
+
+  try {
+    const systemPrompt = buildChatSystemPrompt();
+    const aiReply = await callGroq(state.chatHistory, systemPrompt);
+
+    document.getElementById(typingId)?.remove();
+    addChatMsg('ai', aiReply);
+    state.chatHistory.push({ role: 'assistant', content: aiReply });
+
+    // Keep history manageable
+    if (state.chatHistory.length > 20) {
+      state.chatHistory = state.chatHistory.slice(-20);
+    }
+  } catch(err) {
+    document.getElementById(typingId)?.remove();
+    addChatMsg('ai', '⚠️ Maaf, terjadi kesalahan: ' + err.message + '. Pastikan API key Groq sudah benar.');
+  }
+
+  chatLoading = false;
+  document.getElementById('chatSendBtn').disabled = false;
+}
+
+function buildChatSystemPrompt() {
+  let context = `Kamu adalah AI audit assistant untuk freelancer bernama ${state.profile.name || 'freelancer'} yang bekerja di bidang ${state.profile.expertise || 'umum'}.
+
+Kamu bertugas membantu mereka dengan:
+- Evaluasi dan audit profesionalisme
+- Strategi karir freelancer
+- Tips meningkatkan rating dan reputasi
+- Cara menghadapi klien yang sulit
+- Pricing strategy
+- Portofolio optimization
+
+Berikan jawaban yang konkret, praktis, dan actionable. Gunakan Bahasa Indonesia yang natural.`;
+
+  if (state.report) {
+    context += `\n\nHASIL AUDIT TERAKHIR:
+- Skor keseluruhan: ${state.report.scores.overall}/100
+- Kualitas: ${state.report.scores.quality}/100
+- Deadline: ${state.report.scores.deadline}/100
+- Portofolio: ${state.report.scores.portfolio}/100
+- Komunikasi: ${state.report.scores.communication}/100
+- Verdict: ${state.report.verdict}`;
+  }
+
+  return context;
+}
+
+function addChatMsg(role, text) {
+  const container = document.getElementById('chatMessages');
+  const div = document.createElement('div');
+  div.className = 'msg ' + (role === 'ai' ? 'msg-ai' : 'msg-user');
+  if (role === 'ai') {
+    div.innerHTML = '<strong>AUDIT AI</strong>' + formatMsg(text);
+  } else {
+    div.textContent = text;
+  }
+  container.appendChild(div);
+  scrollChat();
+}
+
+function formatMsg(text) {
+  return text.replace(/\n/g, '<br/>').replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>');
+}
+
+function scrollChat() {
+  const c = document.getElementById('chatMessages');
+  setTimeout(() => c.scrollTop = c.scrollHeight, 50);
+}
+
+function chatKeydown(e) {
+  if (e.key === 'Enter' && !e.shiftKey) {
+    e.preventDefault();
+    sendChat();
+  }
+}
+
+function autoResize(el) {
+  el.style.height = 'auto';
+  el.style.height = Math.min(el.scrollHeight, 100) + 'px';
+}
+
+// ── EXPORT PDF ──
+function exportPDF() {
+  if (!state.report) return;
+  const r = state.report;
+  const scores = r.scores;
+
+  const html = `<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8"/>
+<title>Laporan Audit — ${r.freelancerName}</title>
+<style>
+  body { font-family: 'Segoe UI', sans-serif; max-width: 700px; margin: 0 auto; padding: 40px; color: #1a1a2e; }
+  h1 { font-size: 28px; color: #0a0a0f; margin-bottom: 4px; }
+  .subtitle { color: #666; font-size: 14px; margin-bottom: 32px; }
+  .score-box { background: #0a0a0f; color: white; border-radius: 16px; padding: 32px; text-align: center; margin-bottom: 24px; }
+  .score-big { font-size: 72px; font-weight: 800; color: #6ee7f7; line-height: 1; }
+  .verdict { font-size: 18px; color: #aaa; margin-top: 8px; }
+  .dim { margin-bottom: 12px; }
+  .dim-label { display: flex; justify-content: space-between; font-size: 13px; margin-bottom: 4px; }
+  .bar { height: 8px; background: #eee; border-radius: 8px; }
+  .bar-fill { height: 100%; border-radius: 8px; background: #6ee7f7; }
+  .section { margin-bottom: 24px; }
+  h2 { font-size: 16px; text-transform: uppercase; letter-spacing: 1px; color: #666; border-bottom: 1px solid #eee; padding-bottom: 8px; margin-bottom: 16px; }
+  .analysis { font-size: 14px; line-height: 1.7; color: #333; background: #f8f8fc; padding: 16px; border-radius: 8px; }
+  .rec { display: flex; gap: 12px; padding: 12px; border: 1px solid #eee; border-radius: 8px; margin-bottom: 8px; }
+  .rec-icon { font-size: 24px; }
+  .rec strong { display: block; font-size: 13px; margin-bottom: 2px; }
+  .rec p { font-size: 12px; color: #666; margin: 0; }
+  .tag { display: inline-block; padding: 2px 8px; border-radius: 4px; font-size: 11px; margin-right: 6px; margin-bottom: 6px; background: #f0f0f0; }
+  footer { margin-top: 40px; text-align: center; font-size: 11px; color: #aaa; }
+</style>
+</head>
+<body>
+<h1>Laporan Audit Profesionalisme</h1>
+<div class="subtitle">${r.freelancerName} · ${r.date} · Powered by AuditFreelance AI</div>
+
+<div class="score-box">
+  <div class="score-big">${scores.overall}</div>
+  <div class="verdict">${r.verdict}</div>
+</div>
+
+<div class="section">
+  <h2>Skor per Dimensi</h2>
+  ${[
+    { label: 'Kualitas Hasil Kerja', key: 'quality' },
+    { label: 'Kepatuhan Deadline', key: 'deadline' },
+    { label: 'Portofolio & Kredensial', key: 'portfolio' },
+    { label: 'Komunikasi & Responsivitas', key: 'communication' }
+  ].map(d => `
+    <div class="dim">
+      <div class="dim-label"><span>${d.label}</span><span>${scores[d.key]}/100</span></div>
+      <div class="bar"><div class="bar-fill" style="width:${scores[d.key]}%"></div></div>
+    </div>
+  `).join('')}
+</div>
+
+<div class="section">
+  <h2>Analisis AI</h2>
+  <div class="analysis">${r.analysis}</div>
+</div>
+
+<div class="section">
+  <h2>Kekuatan</h2>
+  ${(r.strengths || []).map(s => `<span class="tag">✓ ${s}</span>`).join('')}
+</div>
+
+<div class="section">
+  <h2>Area Peningkatan</h2>
+  ${(r.improvements || []).map(s => `<span class="tag" style="background:#fff0f0">↑ ${s}</span>`).join('')}
+</div>
+
+<div class="section">
+  <h2>Rekomendasi</h2>
+  ${(r.recommendations || []).map(rec => `
+    <div class="rec">
+      <div class="rec-icon">${rec.icon}</div>
+      <div><strong>${rec.title}</strong><p>${rec.detail}</p></div>
+    </div>
+  `).join('')}
+</div>
+
+<footer>Dibuat dengan AuditFreelance — AI Self-Audit Tool untuk Freelancer Indonesia</footer>
+</body>
+</html>`;
+
+  const blob = new Blob([html], { type: 'text/html' });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = `audit-${r.freelancerName.replace(/ /g,'-')}-${Date.now()}.html`;
+  a.click();
+  URL.revokeObjectURL(url);
+}
+
+// ── SHARE ──
+function shareReport() {
+  if (!state.report) return;
+  const r = state.report;
+  const text = `🔍 Hasil Audit Freelancer — ${r.freelancerName}\n\n⭐ Skor: ${r.scores.overall}/100 — ${r.verdict}\n\n📊 Dimensi:\n• Kualitas: ${r.scores.quality}/100\n• Deadline: ${r.scores.deadline}/100\n• Portofolio: ${r.scores.portfolio}/100\n• Komunikasi: ${r.scores.communication}/100\n\nDibuat dengan AuditFreelance AI`;
+
+  if (navigator.share) {
+    navigator.share({ title: 'Audit Freelancer', text });
+  } else {
+    navigator.clipboard.writeText(text).then(() => {
+      alert('Teks laporan sudah dicopy! Paste ke WhatsApp atau email.');
+    });
+  }
+}
+
+// ── SETTINGS ──
+function openSettings() {
+  document.getElementById('settingsName').value = state.profile.name;
+  document.getElementById('settingsExpertise').value = state.profile.expertise;
+  openModal('settingsModal');
+}
+
+function saveSettings() {
+  state.profile.name = document.getElementById('settingsName').value;
+  state.profile.expertise = document.getElementById('settingsExpertise').value;
+  saveState();
+  document.getElementById('avatarLetter').textContent = state.profile.name[0]?.toUpperCase() || 'F';
+  closeModal('settingsModal');
+}
+
+function resetApp() {
+  if (confirm('Reset semua data? Ini tidak bisa dibatalkan.')) {
+    localStorage.clear();
+    location.reload();
+  }
+}
+
+// ── MODALS ──
+function openModal(id) {
+  document.getElementById(id).classList.add('show');
+}
+function closeModal(id) {
+  document.getElementById(id).classList.remove('show');
+}
+
+document.querySelectorAll('.modal-overlay').forEach(overlay => {
+  overlay.addEventListener('click', (e) => {
+    if (e.target === overlay) overlay.classList.remove('show');
+  });
+});
+
+// ── UTILS ──
+function sleep(ms) { return new Promise(r => setTimeout(r, ms)); }
+
+// ── DRAG & DROP ──
+const uploadZone = document.getElementById('uploadZone');
+if (uploadZone) {
+  uploadZone.addEventListener('dragover', (e) => {
+    e.preventDefault();
+    uploadZone.classList.add('dragover');
+  });
+  uploadZone.addEventListener('dragleave', () => {
+    uploadZone.classList.remove('dragover');
+  });
+  uploadZone.addEventListener('drop', (e) => {
+    e.preventDefault();
+    uploadZone.classList.remove('dragover');
+    handleFiles(e.dataTransfer.files);
+  });
+}
+
+// ── START ──
+init();
+</script>
+</body>
+</html>
